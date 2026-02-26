@@ -8,16 +8,5 @@ JAWABAN SOAL PRAKTIKUM :
 
 2. Jika bg-blue-600 maka box model yang akan berganti warna adalah box model Content dan Padding
 
-To install dependencies:
+3. https://drive.google.com/file/d/1CDjXBC1h4rADzc7IppxYSMvHkpaGYanw/view?usp=drive_link 
 
-```bash
-bun install
-```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.3.8. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
